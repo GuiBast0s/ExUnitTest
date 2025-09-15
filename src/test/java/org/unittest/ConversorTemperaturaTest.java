@@ -1,3 +1,5 @@
+package org.unittest;
+
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -14,7 +16,7 @@ public class ConversorTemperaturaTest {
     void testFahrenheitParaCelsius() {
         assertEquals(0, ConversorTemperatura.fahrenheitParaCelsius(32));
         assertEquals(100, ConversorTemperatura.fahrenheitParaCelsius(212));
-        assertEquals(37, ConversorTemperatura.fahrenheitParaCelsius(98.6), 0.1);
+        assertEquals(37, ConversorTemperatura.fahrenheitParaCelsius(98.6F), 0.1);
     }
 }
 
